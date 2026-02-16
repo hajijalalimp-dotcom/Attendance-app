@@ -1,0 +1,8 @@
+{
+  "name": "Greensland Restaurant Staff Attendance",
+  "description": "A high-security attendance tracking system for Greensland Restaurant, using GPS geofencing and Gemini-powered facial verification.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
